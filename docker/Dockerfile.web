@@ -1,7 +1,7 @@
 # The web app. NEXT_PUBLIC_API_URL is inlined into the browser bundle at build time, so it is a build argument.
 # Build from the repo root:
 #   docker build -f docker/Dockerfile.web --build-arg NEXT_PUBLIC_API_URL=https://api.example.com -t upzy-web .
-FROM oven/bun:1.4 AS build
+FROM oven/bun:1.5 AS build
 WORKDIR /repo
 COPY . .
 RUN bun install --frozen-lockfile
